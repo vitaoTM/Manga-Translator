@@ -75,4 +75,4 @@ gem "faraday"
 
 gem "herb", "~> 0.10.1"
 
-gem "rubyzip", "~> 3.3", require: "zip"
+gem "rubyzip", "~> 3.4", require: "zip"
